@@ -152,7 +152,7 @@ section.in>h2{font-size:clamp(28px,3vw,36px)}#where .sub{margin-top:10px;font-si
 <script>
 (function(){var f=document.getElementById('qf'),n=document.getElementById('qn'),b=f.querySelector('button'),say=function(ok,t){n.className='note '+(ok?'ok':'no');n.textContent=t},
 YES='Thanks. We got your message and will reply by email.',NO='That didn\u2019t send. Please try again in a few minutes.',
-WHY={fields:'Please check your name, email address and club.',link:'Please take out any web links and send it again.',golfers:'Please check the number of golfers.'};
+WHY={fields:'Please check your name, email address and club.',link:'Please take out any web or email addresses from your message and send it again.',golfers:'Please check the number of golfers.'};
 var q=new URLSearchParams(location.search).get('quote');if(q)say(q==='sent',q==='sent'?YES:NO);
 f.addEventListener('submit',function(e){e.preventDefault();if(b.disabled)return;b.disabled=true;b.textContent='Sending\u2026';n.textContent='';
 var d=new FormData(f);d.append('took',Math.round(performance.now()));
